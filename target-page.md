@@ -1,0 +1,2 @@
+This webpage requires data that you entered earlier in order to be properly displayed. You can send this data again, but by doing so you will repeat any action this page previously performed.
+Press the reload button to resubmit the data needed to load the page.
