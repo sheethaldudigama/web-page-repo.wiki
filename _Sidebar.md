@@ -1,2 +1,2 @@
-[home](home)
-[Target](target-page)
+*[home](home)
+*[Target](target-page)
